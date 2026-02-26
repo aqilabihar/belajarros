@@ -1,0 +1,4 @@
+[console_scripts]
+listener = relay_pubsub.listener:main
+relay = relay_pubsub.relay:main
+talker = relay_pubsub.talker:main

@@ -1,0 +1,187 @@
+[0.157s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build', '--symlink-install']
+[0.157s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=True, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=2, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, mixin_files=None, mixin=None, verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0x760f88f91e80>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x760f88f91b80>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x760f88f91b80>>, mixin_verb=('build',))
+[0.204s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.204s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.204s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.204s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.204s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.205s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.205s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/suraqil/ros2_day3_ws'
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.232s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.232s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.233s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.233s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.233s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.233s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.233s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.233s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.233s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.233s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.233s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.233s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.233s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.233s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.233s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[0.233s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[0.233s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[0.233s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[0.234s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[0.234s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[0.234s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[0.234s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[0.234s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[0.234s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[0.234s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[0.234s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[0.234s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[0.234s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[0.234s] Level 1:colcon.colcon_core.package_identification:_identify(src/relay_pubsub) by extensions ['ignore', 'ignore_ament_install']
+[0.234s] Level 1:colcon.colcon_core.package_identification:_identify(src/relay_pubsub) by extension 'ignore'
+[0.234s] Level 1:colcon.colcon_core.package_identification:_identify(src/relay_pubsub) by extension 'ignore_ament_install'
+[0.234s] Level 1:colcon.colcon_core.package_identification:_identify(src/relay_pubsub) by extensions ['colcon_pkg']
+[0.234s] Level 1:colcon.colcon_core.package_identification:_identify(src/relay_pubsub) by extension 'colcon_pkg'
+[0.234s] Level 1:colcon.colcon_core.package_identification:_identify(src/relay_pubsub) by extensions ['colcon_meta']
+[0.234s] Level 1:colcon.colcon_core.package_identification:_identify(src/relay_pubsub) by extension 'colcon_meta'
+[0.234s] Level 1:colcon.colcon_core.package_identification:_identify(src/relay_pubsub) by extensions ['ros']
+[0.234s] Level 1:colcon.colcon_core.package_identification:_identify(src/relay_pubsub) by extension 'ros'
+[0.237s] DEBUG:colcon.colcon_core.package_identification:Package 'src/relay_pubsub' with type 'ros.ament_python' and name 'relay_pubsub'
+[0.237s] Level 1:colcon.colcon_core.package_identification:_identify(src/turtle_draw) by extensions ['ignore', 'ignore_ament_install']
+[0.238s] Level 1:colcon.colcon_core.package_identification:_identify(src/turtle_draw) by extension 'ignore'
+[0.238s] Level 1:colcon.colcon_core.package_identification:_identify(src/turtle_draw) by extension 'ignore_ament_install'
+[0.238s] Level 1:colcon.colcon_core.package_identification:_identify(src/turtle_draw) by extensions ['colcon_pkg']
+[0.238s] Level 1:colcon.colcon_core.package_identification:_identify(src/turtle_draw) by extension 'colcon_pkg'
+[0.238s] Level 1:colcon.colcon_core.package_identification:_identify(src/turtle_draw) by extensions ['colcon_meta']
+[0.238s] Level 1:colcon.colcon_core.package_identification:_identify(src/turtle_draw) by extension 'colcon_meta'
+[0.238s] Level 1:colcon.colcon_core.package_identification:_identify(src/turtle_draw) by extensions ['ros']
+[0.238s] Level 1:colcon.colcon_core.package_identification:_identify(src/turtle_draw) by extension 'ros'
+[0.239s] DEBUG:colcon.colcon_core.package_identification:Package 'src/turtle_draw' with type 'ros.ament_python' and name 'turtle_draw'
+[0.239s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.239s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.239s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.239s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.239s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.269s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[0.269s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[0.272s] WARNING:colcon.colcon_ros.prefix_path.ament:The path '/home/suraqil/ros2_day3_ws/install/turtle_draw' in the environment variable AMENT_PREFIX_PATH doesn't exist
+[0.272s] WARNING:colcon.colcon_ros.prefix_path.ament:The path '/home/suraqil/ros2_day3_ws/install/relay_pubsub' in the environment variable AMENT_PREFIX_PATH doesn't exist
+[0.274s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 0 installed packages in /home/suraqil/ros2_day3_ws/install
+[0.276s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 285 installed packages in /opt/ros/jazzy
+[0.278s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[0.316s] Level 5:colcon.colcon_core.verb:set package 'relay_pubsub' build argument 'cmake_args' from command line to 'None'
+[0.316s] Level 5:colcon.colcon_core.verb:set package 'relay_pubsub' build argument 'cmake_target' from command line to 'None'
+[0.316s] Level 5:colcon.colcon_core.verb:set package 'relay_pubsub' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.316s] Level 5:colcon.colcon_core.verb:set package 'relay_pubsub' build argument 'cmake_clean_cache' from command line to 'False'
+[0.316s] Level 5:colcon.colcon_core.verb:set package 'relay_pubsub' build argument 'cmake_clean_first' from command line to 'False'
+[0.316s] Level 5:colcon.colcon_core.verb:set package 'relay_pubsub' build argument 'cmake_force_configure' from command line to 'False'
+[0.316s] Level 5:colcon.colcon_core.verb:set package 'relay_pubsub' build argument 'ament_cmake_args' from command line to 'None'
+[0.316s] Level 5:colcon.colcon_core.verb:set package 'relay_pubsub' build argument 'catkin_cmake_args' from command line to 'None'
+[0.317s] Level 5:colcon.colcon_core.verb:set package 'relay_pubsub' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.317s] DEBUG:colcon.colcon_core.verb:Building package 'relay_pubsub' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/suraqil/ros2_day3_ws/build/relay_pubsub', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/suraqil/ros2_day3_ws/install/relay_pubsub', 'merge_install': False, 'path': '/home/suraqil/ros2_day3_ws/src/relay_pubsub', 'symlink_install': True, 'test_result_base': None}
+[0.317s] Level 5:colcon.colcon_core.verb:set package 'turtle_draw' build argument 'cmake_args' from command line to 'None'
+[0.317s] Level 5:colcon.colcon_core.verb:set package 'turtle_draw' build argument 'cmake_target' from command line to 'None'
+[0.317s] Level 5:colcon.colcon_core.verb:set package 'turtle_draw' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.317s] Level 5:colcon.colcon_core.verb:set package 'turtle_draw' build argument 'cmake_clean_cache' from command line to 'False'
+[0.317s] Level 5:colcon.colcon_core.verb:set package 'turtle_draw' build argument 'cmake_clean_first' from command line to 'False'
+[0.317s] Level 5:colcon.colcon_core.verb:set package 'turtle_draw' build argument 'cmake_force_configure' from command line to 'False'
+[0.317s] Level 5:colcon.colcon_core.verb:set package 'turtle_draw' build argument 'ament_cmake_args' from command line to 'None'
+[0.317s] Level 5:colcon.colcon_core.verb:set package 'turtle_draw' build argument 'catkin_cmake_args' from command line to 'None'
+[0.317s] Level 5:colcon.colcon_core.verb:set package 'turtle_draw' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.317s] DEBUG:colcon.colcon_core.verb:Building package 'turtle_draw' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/suraqil/ros2_day3_ws/build/turtle_draw', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/suraqil/ros2_day3_ws/install/turtle_draw', 'merge_install': False, 'path': '/home/suraqil/ros2_day3_ws/src/turtle_draw', 'symlink_install': True, 'test_result_base': None}
+[0.317s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.318s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.318s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/suraqil/ros2_day3_ws/src/relay_pubsub' with build type 'ament_python'
+[0.319s] Level 1:colcon.colcon_core.shell:create_environment_hook('relay_pubsub', 'ament_prefix_path')
+[0.323s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.323s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/suraqil/ros2_day3_ws/install/relay_pubsub/share/relay_pubsub/hook/ament_prefix_path.ps1'
+[0.323s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/suraqil/ros2_day3_ws/install/relay_pubsub/share/relay_pubsub/hook/ament_prefix_path.dsv'
+[0.324s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/suraqil/ros2_day3_ws/install/relay_pubsub/share/relay_pubsub/hook/ament_prefix_path.sh'
+[0.324s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.324s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.329s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/suraqil/ros2_day3_ws/src/turtle_draw' with build type 'ament_python'
+[0.329s] Level 1:colcon.colcon_core.shell:create_environment_hook('turtle_draw', 'ament_prefix_path')
+[0.329s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/suraqil/ros2_day3_ws/install/turtle_draw/share/turtle_draw/hook/ament_prefix_path.ps1'
+[0.329s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/suraqil/ros2_day3_ws/install/turtle_draw/share/turtle_draw/hook/ament_prefix_path.dsv'
+[0.330s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/suraqil/ros2_day3_ws/install/turtle_draw/share/turtle_draw/hook/ament_prefix_path.sh'
+[0.330s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.330s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.545s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/suraqil/ros2_day3_ws/src/relay_pubsub'
+[0.545s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.545s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.804s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/suraqil/ros2_day3_ws/src/turtle_draw'
+[0.804s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.804s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.431s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/suraqil/ros2_day3_ws/build/relay_pubsub': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/suraqil/ros2_day3_ws/build/relay_pubsub/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/suraqil/ros2_day3_ws/install/relay_pubsub/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/suraqil/ros2_day3_ws/build/relay_pubsub/build --no-deps symlink_data
+[1.449s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/suraqil/ros2_day3_ws/build/turtle_draw': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/suraqil/ros2_day3_ws/build/turtle_draw/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/suraqil/ros2_day3_ws/install/turtle_draw/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/suraqil/ros2_day3_ws/build/turtle_draw/build --no-deps symlink_data
+[2.063s] Level 1:colcon.colcon_core.shell:create_environment_hook('relay_pubsub', 'pythonpath_develop')
+[2.064s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/suraqil/ros2_day3_ws/build/relay_pubsub/share/relay_pubsub/hook/pythonpath_develop.ps1'
+[2.064s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/suraqil/ros2_day3_ws/build/relay_pubsub' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/suraqil/ros2_day3_ws/build/relay_pubsub/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/suraqil/ros2_day3_ws/install/relay_pubsub/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/suraqil/ros2_day3_ws/build/relay_pubsub/build --no-deps symlink_data
+[2.065s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/suraqil/ros2_day3_ws/build/relay_pubsub/share/relay_pubsub/hook/pythonpath_develop.dsv'
+[2.065s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/suraqil/ros2_day3_ws/build/relay_pubsub/share/relay_pubsub/hook/pythonpath_develop.sh'
+[2.070s] Level 1:colcon.colcon_core.environment:checking '/home/suraqil/ros2_day3_ws/install/relay_pubsub' for CMake module files
+[2.071s] Level 1:colcon.colcon_core.environment:checking '/home/suraqil/ros2_day3_ws/install/relay_pubsub' for CMake config files
+[2.072s] Level 1:colcon.colcon_core.environment:checking '/home/suraqil/ros2_day3_ws/install/relay_pubsub/lib'
+[2.072s] Level 1:colcon.colcon_core.environment:checking '/home/suraqil/ros2_day3_ws/install/relay_pubsub/bin'
+[2.072s] Level 1:colcon.colcon_core.environment:checking '/home/suraqil/ros2_day3_ws/install/relay_pubsub/lib/pkgconfig/relay_pubsub.pc'
+[2.072s] Level 1:colcon.colcon_core.environment:checking '/home/suraqil/ros2_day3_ws/install/relay_pubsub/lib/python3.12/site-packages'
+[2.072s] Level 1:colcon.colcon_core.shell:create_environment_hook('relay_pubsub', 'pythonpath')
+[2.072s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/suraqil/ros2_day3_ws/install/relay_pubsub/share/relay_pubsub/hook/pythonpath.ps1'
+[2.073s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/suraqil/ros2_day3_ws/install/relay_pubsub/share/relay_pubsub/hook/pythonpath.dsv'
+[2.073s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/suraqil/ros2_day3_ws/install/relay_pubsub/share/relay_pubsub/hook/pythonpath.sh'
+[2.074s] Level 1:colcon.colcon_core.environment:checking '/home/suraqil/ros2_day3_ws/install/relay_pubsub/bin'
+[2.074s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(relay_pubsub)
+[2.074s] INFO:colcon.colcon_core.shell:Creating package script '/home/suraqil/ros2_day3_ws/install/relay_pubsub/share/relay_pubsub/package.ps1'
+[2.075s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/suraqil/ros2_day3_ws/install/relay_pubsub/share/relay_pubsub/package.dsv'
+[2.075s] INFO:colcon.colcon_core.shell:Creating package script '/home/suraqil/ros2_day3_ws/install/relay_pubsub/share/relay_pubsub/package.sh'
+[2.076s] INFO:colcon.colcon_core.shell:Creating package script '/home/suraqil/ros2_day3_ws/install/relay_pubsub/share/relay_pubsub/package.bash'
+[2.077s] INFO:colcon.colcon_core.shell:Creating package script '/home/suraqil/ros2_day3_ws/install/relay_pubsub/share/relay_pubsub/package.zsh'
+[2.077s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/suraqil/ros2_day3_ws/install/relay_pubsub/share/colcon-core/packages/relay_pubsub)
+[2.087s] Level 1:colcon.colcon_core.shell:create_environment_hook('turtle_draw', 'pythonpath_develop')
+[2.087s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/suraqil/ros2_day3_ws/build/turtle_draw/share/turtle_draw/hook/pythonpath_develop.ps1'
+[2.088s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/suraqil/ros2_day3_ws/build/turtle_draw/share/turtle_draw/hook/pythonpath_develop.dsv'
+[2.088s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/suraqil/ros2_day3_ws/build/turtle_draw/share/turtle_draw/hook/pythonpath_develop.sh'
+[2.089s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/suraqil/ros2_day3_ws/build/turtle_draw' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/suraqil/ros2_day3_ws/build/turtle_draw/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/suraqil/ros2_day3_ws/install/turtle_draw/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/suraqil/ros2_day3_ws/build/turtle_draw/build --no-deps symlink_data
+[2.089s] Level 1:colcon.colcon_core.environment:checking '/home/suraqil/ros2_day3_ws/install/turtle_draw' for CMake module files
+[2.089s] Level 1:colcon.colcon_core.environment:checking '/home/suraqil/ros2_day3_ws/install/turtle_draw' for CMake config files
+[2.090s] Level 1:colcon.colcon_core.environment:checking '/home/suraqil/ros2_day3_ws/install/turtle_draw/lib'
+[2.090s] Level 1:colcon.colcon_core.environment:checking '/home/suraqil/ros2_day3_ws/install/turtle_draw/bin'
+[2.090s] Level 1:colcon.colcon_core.environment:checking '/home/suraqil/ros2_day3_ws/install/turtle_draw/lib/pkgconfig/turtle_draw.pc'
+[2.090s] Level 1:colcon.colcon_core.environment:checking '/home/suraqil/ros2_day3_ws/install/turtle_draw/lib/python3.12/site-packages'
+[2.090s] Level 1:colcon.colcon_core.shell:create_environment_hook('turtle_draw', 'pythonpath')
+[2.090s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/suraqil/ros2_day3_ws/install/turtle_draw/share/turtle_draw/hook/pythonpath.ps1'
+[2.091s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/suraqil/ros2_day3_ws/install/turtle_draw/share/turtle_draw/hook/pythonpath.dsv'
+[2.091s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/suraqil/ros2_day3_ws/install/turtle_draw/share/turtle_draw/hook/pythonpath.sh'
+[2.091s] Level 1:colcon.colcon_core.environment:checking '/home/suraqil/ros2_day3_ws/install/turtle_draw/bin'
+[2.092s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(turtle_draw)
+[2.092s] INFO:colcon.colcon_core.shell:Creating package script '/home/suraqil/ros2_day3_ws/install/turtle_draw/share/turtle_draw/package.ps1'
+[2.092s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/suraqil/ros2_day3_ws/install/turtle_draw/share/turtle_draw/package.dsv'
+[2.093s] INFO:colcon.colcon_core.shell:Creating package script '/home/suraqil/ros2_day3_ws/install/turtle_draw/share/turtle_draw/package.sh'
+[2.093s] INFO:colcon.colcon_core.shell:Creating package script '/home/suraqil/ros2_day3_ws/install/turtle_draw/share/turtle_draw/package.bash'
+[2.093s] INFO:colcon.colcon_core.shell:Creating package script '/home/suraqil/ros2_day3_ws/install/turtle_draw/share/turtle_draw/package.zsh'
+[2.093s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/suraqil/ros2_day3_ws/install/turtle_draw/share/colcon-core/packages/turtle_draw)
+[2.094s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[2.095s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[2.095s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[2.095s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[2.100s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[2.100s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[2.100s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[2.125s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[2.126s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/suraqil/ros2_day3_ws/install/local_setup.ps1'
+[2.126s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/suraqil/ros2_day3_ws/install/_local_setup_util_ps1.py'
+[2.127s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/suraqil/ros2_day3_ws/install/setup.ps1'
+[2.128s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/suraqil/ros2_day3_ws/install/local_setup.sh'
+[2.128s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/suraqil/ros2_day3_ws/install/_local_setup_util_sh.py'
+[2.129s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/suraqil/ros2_day3_ws/install/setup.sh'
+[2.130s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/suraqil/ros2_day3_ws/install/local_setup.bash'
+[2.131s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/suraqil/ros2_day3_ws/install/setup.bash'
+[2.132s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/suraqil/ros2_day3_ws/install/local_setup.zsh'
+[2.132s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/suraqil/ros2_day3_ws/install/setup.zsh'

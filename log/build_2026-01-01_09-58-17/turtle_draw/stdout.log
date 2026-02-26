@@ -1,0 +1,20 @@
+running develop
+running egg_info
+creating turtle_draw.egg-info
+writing turtle_draw.egg-info/PKG-INFO
+writing dependency_links to turtle_draw.egg-info/dependency_links.txt
+writing requirements to turtle_draw.egg-info/requires.txt
+writing top-level names to turtle_draw.egg-info/top_level.txt
+writing manifest file 'turtle_draw.egg-info/SOURCES.txt'
+reading manifest file 'turtle_draw.egg-info/SOURCES.txt'
+writing manifest file 'turtle_draw.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/suraqil/ros2_day3_ws/install/turtle_draw/lib/python3.12/site-packages/turtle-draw.egg-link (link to .)
+
+Installed /home/suraqil/ros2_day3_ws/build/turtle_draw
+running symlink_data
+creating /home/suraqil/ros2_day3_ws/install/turtle_draw/share/ament_index
+creating /home/suraqil/ros2_day3_ws/install/turtle_draw/share/ament_index/resource_index
+creating /home/suraqil/ros2_day3_ws/install/turtle_draw/share/ament_index/resource_index/packages
+symbolically linking /home/suraqil/ros2_day3_ws/build/turtle_draw/resource/turtle_draw -> /home/suraqil/ros2_day3_ws/install/turtle_draw/share/ament_index/resource_index/packages
+symbolically linking /home/suraqil/ros2_day3_ws/build/turtle_draw/package.xml -> /home/suraqil/ros2_day3_ws/install/turtle_draw/share/turtle_draw

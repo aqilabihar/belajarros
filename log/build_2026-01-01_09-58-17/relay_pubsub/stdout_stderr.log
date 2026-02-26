@@ -1,0 +1,24 @@
+running develop
+running egg_info
+creating relay_pubsub.egg-info
+writing relay_pubsub.egg-info/PKG-INFO
+writing dependency_links to relay_pubsub.egg-info/dependency_links.txt
+writing entry points to relay_pubsub.egg-info/entry_points.txt
+writing requirements to relay_pubsub.egg-info/requires.txt
+writing top-level names to relay_pubsub.egg-info/top_level.txt
+writing manifest file 'relay_pubsub.egg-info/SOURCES.txt'
+reading manifest file 'relay_pubsub.egg-info/SOURCES.txt'
+writing manifest file 'relay_pubsub.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/suraqil/ros2_day3_ws/install/relay_pubsub/lib/python3.12/site-packages/relay-pubsub.egg-link (link to .)
+Installing listener script to /home/suraqil/ros2_day3_ws/install/relay_pubsub/lib/relay_pubsub
+Installing relay script to /home/suraqil/ros2_day3_ws/install/relay_pubsub/lib/relay_pubsub
+Installing talker script to /home/suraqil/ros2_day3_ws/install/relay_pubsub/lib/relay_pubsub
+
+Installed /home/suraqil/ros2_day3_ws/build/relay_pubsub
+running symlink_data
+creating /home/suraqil/ros2_day3_ws/install/relay_pubsub/share/ament_index
+creating /home/suraqil/ros2_day3_ws/install/relay_pubsub/share/ament_index/resource_index
+creating /home/suraqil/ros2_day3_ws/install/relay_pubsub/share/ament_index/resource_index/packages
+symbolically linking /home/suraqil/ros2_day3_ws/build/relay_pubsub/resource/relay_pubsub -> /home/suraqil/ros2_day3_ws/install/relay_pubsub/share/ament_index/resource_index/packages
+symbolically linking /home/suraqil/ros2_day3_ws/build/relay_pubsub/package.xml -> /home/suraqil/ros2_day3_ws/install/relay_pubsub/share/relay_pubsub

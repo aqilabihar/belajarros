@@ -1,0 +1,15 @@
+package.xml
+setup.cfg
+setup.py
+relay_pubsub/__init__.py
+relay_pubsub/listener.py
+relay_pubsub/relay.py
+relay_pubsub/talker.py
+relay_pubsub.egg-info/PKG-INFO
+relay_pubsub.egg-info/SOURCES.txt
+relay_pubsub.egg-info/dependency_links.txt
+relay_pubsub.egg-info/entry_points.txt
+relay_pubsub.egg-info/requires.txt
+relay_pubsub.egg-info/top_level.txt
+relay_pubsub.egg-info/zip-safe
+resource/relay_pubsub

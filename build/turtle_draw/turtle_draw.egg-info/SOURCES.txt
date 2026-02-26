@@ -1,0 +1,11 @@
+package.xml
+setup.cfg
+setup.py
+resource/turtle_draw
+turtle_draw/__init__.py
+turtle_draw.egg-info/PKG-INFO
+turtle_draw.egg-info/SOURCES.txt
+turtle_draw.egg-info/dependency_links.txt
+turtle_draw.egg-info/requires.txt
+turtle_draw.egg-info/top_level.txt
+turtle_draw.egg-info/zip-safe
